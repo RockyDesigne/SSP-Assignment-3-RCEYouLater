@@ -1,0 +1,9 @@
+version: '3'
+services:
+  activemq:
+    image: symptoma/activemq:5.15.10
+    container_name: activemq-victim
+    ports:
+      - "61616:61616" # OpenWire port (Vulnerable)
+      - "8161:8161"   # Web Console
+    restart: always
