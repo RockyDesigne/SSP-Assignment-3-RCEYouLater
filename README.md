@@ -3,6 +3,8 @@
 **Team:** RCE You Later
 **Members:** Banica Horia Alexandru, Comarlau Vlad-Constantin
 
+**Video link of using the repo to do the PoC: https://www.youtube.com/watch?v=vum4qTF4ygU**
+
 ## 🚨 Overview
 This repository contains a fully functional Proof-of-Concept (PoC) for **CVE-2023-46604**.
 This vulnerability allows an attacker to execute arbitrary shell commands on a vulnerable Apache ActiveMQ server (version 5.15.10) by forcing it to deserialize a malicious XML configuration file.
